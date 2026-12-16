@@ -20,6 +20,8 @@ const PUBLIC_PATHS = [
   'site.webmanifest',
   '.nojekyll',
   '.well-known',
+  'README.md',
+  'LICENSE',
   'SECURITY.md',
   'assets'
 ];
@@ -102,6 +104,13 @@ for (const file of htmlFiles) {
 for (const field of FIELDS) {
   if (counts[field] === 0) {
     fail(`Platzhalter {{${field}}} wurde in keiner HTML-Datei gefunden.`);
+  }
+}
+
+const imprintHtml = await readFile(path.join(OUT, 'impressum.html'), 'utf8');
+for (const field of FIELDS) {
+  if (!imprintHtml.includes(escapeHtml(values[field]))) {
+    fail(`Impressum enthält keinen Wert für ${field}.`);
   }
 }
 

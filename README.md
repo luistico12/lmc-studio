@@ -50,7 +50,7 @@ Die Seite wird über **GitHub Pages** aus GitHub Actions veröffentlicht (`.gith
 
 Die persönlichen Angaben für Impressum und Datenschutz stehen **nicht** im Repository. Beim Build liest `scripts/build.mjs` die Repository-Secrets `IMPRINT_NAME`, `IMPRINT_STREET`, `IMPRINT_CITY` und `IMPRINT_EMAIL`, setzt sie in eine Kopie unter `_site/` ein und lädt diese als Pages-Artifact hoch. Die Werte werden nie ins Repository geschrieben und nicht in den Logs ausgegeben. Fehlt ein Secret, bricht der Build ab, damit keine Platzhalter online gehen.
 
-Auf der veröffentlichten Website sind die Impressum-Angaben öffentlich sichtbar – das ist der Zweck eines Impressums. Im GitHub-Repository stehen nur die Platzhalter.
+Auf der veröffentlichten Website sind die Impressum-Angaben öffentlich sichtbar – das ist der Zweck eines Impressums. Auch das Pages-Artifact des Deploy-Runs ist öffentlich herunterladbar. Im GitHub-Repository stehen nur die Platzhalter.
 
 ## Rechte
 
