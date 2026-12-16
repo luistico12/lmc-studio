@@ -26,10 +26,11 @@ Wir bemühen uns um eine schnelle Rückmeldung. Bitte gib uns angemessene Zeit z
 - **Frameguard**: `assets/js/frame-guard.js` verhindert das Einbetten in fremde Seiten; GitHub Pages erzwingt zusätzlich HTTPS.
 - **DOM-Sicherheit**: Nutzereingaben in der Suche werden nur über `textContent` und DOM-APIs eingesetzt, nie als HTML interpretiert. Es gibt keine `eval`-Aufrufe und keine dynamischen Skripte.
 - **Keine Datenspeicherung**: Keine Formulare, Konten oder Datenbanken. Nur ein lokaler Eintrag (`lmc-cookie-choice-v1`) merkt sich den Cookie-Hinweis.
+- **Impressum-Daten nur als Secrets**: Name, Anschrift und E-Mail für das Impressum stehen nicht im Quellcode. Der Deploy-Workflow setzt die Repository-Secrets erst beim Build in das Pages-Artifact ein und gibt sie nicht in Logs aus. Die eingesetzten Actions sind auf feste Commit-SHAs gepinnt; der Workflow läuft nur auf `main` und hat nur die nötigen Rechte.
 
 ## Unterstützte Versionen
 
-Aktuell wird nur der Stand auf dem Branch `main` unterstützt (Version 1.0.0, Stand 16. Dezember 2026).
+Aktuell wird nur der Stand auf dem Branch `main` unterstützt (Version 1.1.0, Stand 16. Dezember 2026).
 
 ## Hinweis zu eingebetteten Spielen
 

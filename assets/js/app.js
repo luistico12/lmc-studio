@@ -86,8 +86,8 @@
     { title: 'Sicherheit', desc: 'Technische und organisatorische Maßnahmen zum Schutz der Website.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-shield', href: '#sicherheit', page: 'datenschutz' },
     { title: 'Aktualität dieser Erklärung', desc: 'Stand und versionierte Änderungen der Datenschutzerklärung.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-clock', href: '#aktualitaet', page: 'datenschutz' },
     { title: 'Angaben gemäß § 5 DDG', desc: 'Anbieterkennzeichnung für dieses private Projekt.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-file', href: '#angaben', page: 'impressum' },
-    { title: 'Kontakt', desc: 'Kontakt über GitHub und Discord.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-chat', href: '#kontakt', page: 'impressum' },
-    { title: 'Anschrift', desc: 'Hinweis zur privaten Anschrift.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-info', href: '#anschrift', page: 'impressum' },
+    { title: 'Kontakt', desc: 'Kontakt über E-Mail, GitHub und Discord.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-chat', href: '#kontakt', page: 'impressum' },
+    { title: 'Anschrift', desc: 'Anschrift für rechtliche Anliegen.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-info', href: '#anschrift', page: 'impressum' },
     { title: 'Inhalt & Haftung', desc: 'Haftung für eigene und fremde Inhalte.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-file', href: '#inhalt', page: 'impressum' },
     { title: 'Links', desc: 'Haftung für Inhalte externer Links.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-external', href: '#links', page: 'impressum' },
     { title: 'Urheberrecht', desc: 'Rechte an Inhalten, Code und Markenzeichen.', cat: 'Impressum', catLabel: 'Impressum', icon: 'i-lock', href: '#urheberrecht', page: 'impressum' }

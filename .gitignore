@@ -1,0 +1,2 @@
+# Lokaler Build-Output – wird nur beim Deploy erzeugt und darf nie ins Repository.
+_site/
