@@ -1,0 +1,46 @@
+name: Publish site files
+
+on:
+  push:
+    paths:
+      - '.bootstrap/**'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download and verify site archive
+        env:
+          SITE_URL: https://tmpfiles.org/dl/1797439527.11ee870af027ecb2/w7Ag2aF9ET10/site.tar.gz
+          SITE_SHA256: 6eb1e1b4f2cb09db0f121c849cbe5a6227a1145aa4372bfba06ac17501d2fc65
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 4 --retry-delay 3 --max-time 180 -o /tmp/site.tar.gz "$SITE_URL"
+          echo "$SITE_SHA256  /tmp/site.tar.gz" | sha256sum -c -
+
+      - name: Unpack site into repository
+        run: |
+          set -euo pipefail
+          rm -rf .bootstrap .github
+          tar -xzf /tmp/site.tar.gz -C .
+          ls -la
+          git status --short | head -60
+
+      - name: Commit and push site files
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes to commit"; exit 0; fi
+          git commit -m "Publish LMC Studio website (v1.0.0)"
+          git push origin HEAD:main
