@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   apply:
@@ -21,11 +20,10 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Apply patch and trigger deploy
+      - name: Apply patch
         env:
-          GH_TOKEN: ${{ github.token }}
-          PATCH_URL: https://tmpfiles.org/dl/1797450504.9f6e383c99880838/wuAd20GMG1C0/site.patch
-          PATCH_SHA256: e760afcf2a024b07e0c851aed57458cbbebb2f5248db11bb8901af3dd477ef5e
+          PATCH_URL: https://tmpfiles.org/dl/1797450847.c81cddb3f45049e0/wkA425GupitW/site2.patch
+          PATCH_SHA256: f81ae660e29f6abb125d82f752986a448aceee3d1d8e377eb6e3c477df2bfc86
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 "$PATCH_URL" -o "$RUNNER_TEMP/site.patch"
@@ -37,11 +35,3 @@ jobs:
           git add -A
           git commit -m "Use GitHub Actions secrets for imprint data (v1.1.0)"
           git push origin HEAD:main
-          for attempt in 1 2 3 4 5; do
-            if gh workflow run deploy.yml --ref main; then
-              exit 0
-            fi
-            sleep 3
-          done
-          echo "Could not trigger deploy workflow" >&2
-          exit 1
