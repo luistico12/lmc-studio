@@ -1,0 +1,16 @@
+{
+  "name": "LMC Studio",
+  "short_name": "LMC Studio",
+  "description": "Kostenlose Browsergames, Paper-Plugins und NeoForge-Mods von Luis D., Eliah Z. und Leander H. – für immer kostenlos und Open Source.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

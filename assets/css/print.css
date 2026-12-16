@@ -1,0 +1,413 @@
+/* LMC Studio — print stylesheet (loaded with media="print") */
+@page {
+  size: A4;
+  margin: 15mm 14mm 16mm;
+}
+
+html,
+body {
+  background: #fff !important;
+  color: #111 !important;
+  font-size: 10.5pt !important;
+  line-height: 1.5 !important;
+}
+
+body {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.skip-link,
+.loader,
+.bg,
+.scroll-progress,
+.site-header,
+.mobile-menu,
+.section-rail,
+.floating-stack,
+.cookie-banner,
+.search-dialog,
+.game-dialog,
+.toast,
+.project-toolbar,
+.hero__actions,
+.hero__trust,
+.launcher,
+.hero-stage,
+.hero__eyebrow,
+.wordmark,
+.card-actions,
+.project-card__tools,
+.terminal__foot,
+.faq-item summary svg,
+.contact-panel__actions,
+.footer-social,
+.legal-toc,
+.back-link,
+.btn,
+.copy-btn,
+.icon-btn,
+button,
+dialog,
+noscript,
+.bg,
+.faq-icon {
+  display: none !important;
+}
+
+main,
+.container {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+section,
+.legal-content {
+  padding: 0 !important;
+}
+
+.section + .section {
+  border-top: 0 !important;
+}
+
+.print-only {
+  display: block !important;
+}
+
+.print-meta {
+  margin-top: 10mm;
+  padding-top: 3mm;
+  border-top: 0.4pt solid #999;
+  color: #555 !important;
+  font-size: 8pt !important;
+}
+
+a {
+  color: #111 !important;
+  text-decoration: underline;
+}
+
+a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 8pt;
+  font-weight: 400;
+  color: #444;
+  word-break: break-all;
+}
+
+.game-direct::after,
+.project-card__foot a::after,
+.footer-col a::after {
+  content: "";
+}
+
+h1, h2, h3, h4 {
+  color: #111 !important;
+  letter-spacing: -0.02em !important;
+}
+
+h1 { font-size: 26pt !important; }
+h2 { font-size: 18pt !important; margin-bottom: 3mm !important; }
+h3 { font-size: 13pt !important; }
+h4 { font-size: 11.5pt !important; }
+
+.text-gradient {
+  background: none !important;
+  -webkit-text-fill-color: #111 !important;
+  color: #111 !important;
+}
+
+.eyebrow,
+.eyebrow-pill,
+.chip,
+.tag,
+.license,
+.status-dot {
+  color: #222 !important;
+  background: #fff !important;
+  border: 0.5pt solid #888 !important;
+  box-shadow: none !important;
+}
+
+.hero {
+  padding: 0 0 6mm !important;
+}
+
+.hero__grid {
+  display: block !important;
+}
+
+.hero__title {
+  margin: 0 0 3mm !important;
+  font-size: 22pt !important;
+}
+
+.hero__lead {
+  max-width: none !important;
+  color: #222 !important;
+  font-size: 10.5pt !important;
+}
+
+.hero-stats {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  margin: 5mm 0 0 !important;
+  border: 0.5pt solid #999 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.stat {
+  padding: 3mm !important;
+  border-color: #ccc !important;
+}
+
+.stat dd {
+  color: #111 !important;
+  font-size: 15pt !important;
+}
+
+.stat dt {
+  color: #444 !important;
+  font-size: 7.5pt !important;
+}
+
+.section-head {
+  display: block !important;
+  margin-bottom: 5mm !important;
+}
+
+.section-head__lead,
+.section-lead,
+p {
+  color: #222 !important;
+}
+
+.pillars,
+.projects-grid,
+.team-grid {
+  display: block !important;
+}
+
+.pillar,
+.promise,
+.promise::before,
+.promise::after,
+.contact-panel::after,
+.card,
+.project-card,
+.game-card,
+.founder-card,
+.faq-item,
+.glass-panel,
+.contact-panel {
+  margin: 0 0 5mm !important;
+  padding: 4mm !important;
+  border: 0.5pt solid #aaa !important;
+  border-radius: 3mm !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.pillar::before,
+.pillar::after,
+.card::before,
+.game-card__shade,
+.game-card__badges,
+.game-card__index {
+  display: none !important;
+}
+.promise {
+  display: block !important;
+}
+.promise__list {
+  margin-top: 4mm !important;
+}
+.promise__list li {
+  margin-bottom: 2.5mm !important;
+}
+.promise__icon {
+  display: none !important;
+}
+.promise__list strong {
+  color: #111 !important;
+}
+.promise__list p {
+  color: #222 !important;
+}
+.section-lead,
+.section-head__lead {
+  color: #222 !important;
+}
+
+.pillar__top {
+  margin-bottom: 2mm !important;
+}
+
+.pillar__icon {
+  width: 9mm !important;
+  height: 9mm !important;
+  border: 0.5pt solid #888 !important;
+  background: #fff !important;
+  color: #111 !important;
+}
+
+.game-card__media,
+.game-card__media img {
+  width: 100% !important;
+  max-height: 62mm !important;
+  border-radius: 2mm !important;
+  object-fit: cover !important;
+}
+
+.game-card__body,
+.project-card {
+  padding: 0 !important;
+}
+
+.game-card__body {
+  margin-top: 3mm !important;
+}
+
+.game-card__links {
+  margin: 2mm 0 !important;
+}
+
+.project-group[hidden],
+.project-card[hidden],
+.game-card[hidden] {
+  display: block !important;
+}
+
+.group-head {
+  margin: 7mm 0 3mm !important;
+  padding-bottom: 2mm !important;
+  border-bottom: 0.5pt solid #aaa !important;
+}
+
+.group-head p,
+.group-count {
+  color: #444 !important;
+}
+
+.project-icon {
+  width: 9mm !important;
+  height: 9mm !important;
+  border: 0.5pt solid #888 !important;
+  background: #fff !important;
+  color: #111 !important;
+}
+
+.avatar {
+  width: 13mm !important;
+  height: 13mm !important;
+  background: #111 !important;
+  color: #fff !important;
+}
+
+.team-note,
+.callout {
+  border: 0.5pt solid #999 !important;
+  background: #f5f5f5 !important;
+  color: #222 !important;
+}
+
+.faq-list {
+  display: block !important;
+}
+
+.faq-item summary {
+  padding: 2mm 0 !important;
+  color: #111 !important;
+}
+
+.faq-item__body {
+  padding: 0 0 2mm !important;
+  color: #222 !important;
+}
+
+.faq-item:not([open]) .faq-item__body {
+  display: block !important;
+}
+
+.promise {
+  display: block !important;
+}
+
+.terminal {
+  display: none !important;
+}
+
+.contact-panel {
+  display: block !important;
+}
+
+.site-footer {
+  display: block !important;
+  margin-top: 6mm !important;
+  padding: 4mm 0 0 !important;
+  border-top: 0.5pt solid #999 !important;
+  background: #fff !important;
+  color: #222 !important;
+}
+
+.site-footer__grid {
+  display: none !important;
+}
+
+.site-footer__bottom {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 2mm 6mm !important;
+  padding: 0 !important;
+  border: 0 !important;
+  color: #444 !important;
+  font-size: 8pt !important;
+}
+
+.reveal-init {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Legal pages */
+.legal-hero {
+  padding: 0 0 5mm !important;
+}
+
+.legal-layout {
+  display: block !important;
+}
+
+.legal-card {
+  margin: 0 0 4mm !important;
+  padding: 4mm !important;
+  border: 0.5pt solid #bbb !important;
+  border-radius: 2mm !important;
+  background: #fff !important;
+  break-inside: avoid;
+}
+
+.legal-card h2 {
+  margin-bottom: 2mm !important;
+  font-size: 12pt !important;
+}
+
+.legal-card p,
+.legal-card li {
+  color: #222 !important;
+  font-size: 10pt !important;
+}
+
+.legal-meta {
+  color: #444 !important;
+}
+
+.legal-card a[href^="http"]::after {
+  content: " (" attr(href) ")";
+}
