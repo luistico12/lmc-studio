@@ -76,14 +76,14 @@
     { title: 'Team', desc: 'Luis D., Eliah Z. und Leander H. – die Gründer hinter LMC Studio.', cat: 'Bereich', catLabel: 'Team', icon: 'i-users', href: '#team', page: 'index' },
     { title: 'Immer kostenlos & Open Source', desc: 'Unser Versprechen: kostenlos, werbefrei, offen und nachvollziehbar.', cat: 'Bereich', catLabel: 'Versprechen', icon: 'i-heart', href: '#opensource', page: 'index', quick: true },
     { title: 'Häufige Fragen', desc: 'Antworten zu Kosten, Accounts, Datenschutz, Nutzung und Technik.', cat: 'Bereich', catLabel: 'FAQ', icon: 'i-info', href: '#faq', page: 'index' },
-    { title: 'Kontakt', desc: 'Schreib uns über GitHub oder Discord.', cat: 'Bereich', catLabel: 'Kontakt', icon: 'i-chat', href: '#kontakt', page: 'index' },
+    { title: 'Kontakt', desc: 'Folge uns auf WhatsApp oder schreib uns über GitHub und Discord.', cat: 'Bereich', catLabel: 'Kontakt', icon: 'i-chat', href: '#kontakt', page: 'index' },
     { title: 'Datenschutzerklärung', desc: 'Informationen zur Verarbeitung personenbezogener Daten.', cat: 'Rechtliches', catLabel: 'Seite', icon: 'i-file', href: 'datenschutz.html', page: '_link' },
     { title: 'Impressum', desc: 'Anbieterkennzeichnung und Kontaktangaben.', cat: 'Rechtliches', catLabel: 'Seite', icon: 'i-file', href: 'impressum.html', page: '_link' },
     { title: 'Verantwortlicher', desc: 'Wer für die Verarbeitung personenbezogener Daten verantwortlich ist.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-users', href: '#verantwortlich', page: 'datenschutz' },
     { title: 'Hosting bei GitHub Pages', desc: 'Wie die Website gehostet wird und welche Daten dabei anfallen.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-server', href: '#hosting', page: 'datenschutz' },
     { title: 'Cookies & lokaler Speicher', desc: 'Welche Cookies und Speicher-Einträge verwendet werden.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-cookie', href: '#cookies', page: 'datenschutz' },
     { title: 'Eingebettete Spiele', desc: 'Spiele laufen auf GitHub Pages; es werden keine externen Tracker geladen.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-gamepad', href: '#spiele', page: 'datenschutz' },
-    { title: 'Externe Links', desc: 'GitHub und Discord – was beim Klick auf externe Links passiert.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-external', href: '#links', page: 'datenschutz' },
+    { title: 'Externe Links', desc: 'GitHub, WhatsApp und Discord – was beim Klick auf externe Links passiert.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-external', href: '#links', page: 'datenschutz' },
     { title: 'Deine Rechte', desc: 'Auskunft, Berichtigung, Löschung, Widerspruch und Beschwerde.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-scale', href: '#rechte', page: 'datenschutz' },
     { title: 'Sicherheit', desc: 'Technische und organisatorische Maßnahmen zum Schutz der Website.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-shield', href: '#sicherheit', page: 'datenschutz' },
     { title: 'Aktualität dieser Erklärung', desc: 'Stand und versionierte Änderungen der Datenschutzerklärung.', cat: 'Datenschutz', catLabel: 'Datenschutz', icon: 'i-clock', href: '#aktualitaet', page: 'datenschutz' },
@@ -304,7 +304,7 @@
     var desc = $('#hero-desc');
     var play = $('#hero-play');
     var external = $('#hero-external');
-    var active = 'antwars';
+    var active = 'mine-the-asteroids';
     tabs.forEach(function (tab) {
       if (tab.getAttribute('aria-selected') === 'true') active = tab.getAttribute('data-game-tab') || active;
     });
