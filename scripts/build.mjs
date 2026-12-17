@@ -32,6 +32,11 @@ const INDEX_PARTS = 'src/pages/index';
 
 const IMAGES = [
   {
+    out: 'assets/img/games/antwars.webp',
+    chunks: 'src/images/antwars.webp.b64',
+    sha256: '16ae403c033ade1dd78137a7496c15c57bd1e95d3645e3a05e4950a5c611b038'
+  },
+  {
     out: 'assets/img/games/venus-sweepers.webp',
     chunks: 'src/images/venus-sweepers.webp.b64',
     sha256: 'ed332759ef6a320d96fbf565d9f6a75083889369336f9ebdba67457ae55bd16b'
