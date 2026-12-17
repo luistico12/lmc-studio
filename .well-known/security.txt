@@ -1,5 +1,5 @@
 Contact: https://github.com/luistico12/lmc-studio/security/advisories/new
-Contact: https://discord.com/invite/Ms6AvGs56Z
+Contact: https://discord.gg/vdSknNvm3A
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: de, en
 Canonical: https://luistico12.github.io/lmc-studio/.well-known/security.txt

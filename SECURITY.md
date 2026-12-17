@@ -7,7 +7,7 @@ Wir nehmen Sicherheit ernst – auch bei einem kostenlosen Hobby-Projekt.
 Bitte melde Sicherheitsprobleme **verantwortungsvoll** und nicht öffentlich:
 
 1. **GitHub Security Advisory** (bevorzugt): https://github.com/luistico12/lmc-studio/security/advisories/new
-2. **Discord**: https://discord.com/invite/Ms6AvGs56Z – schreibe uns dort direkt an.
+2. **Discord**: https://discord.gg/vdSknNvm3A – schreibe uns dort direkt an.
 
 Bitte nenne in deiner Meldung:
 
