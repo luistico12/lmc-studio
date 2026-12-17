@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 // Baut die öffentliche Website nach _site/ und setzt die Impressum-Daten
 // aus den Repository-Secrets ein. Secret-Werte werden nie ausgegeben.
+// Große Quellen (Startseite, Bilder) liegen zerlegt unter src/ und werden hier
+// zusammengesetzt; src/ selbst wird nicht veröffentlicht.
 
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +14,6 @@ const OUT = path.join(ROOT, '_site');
 
 // Nur diese Dateien und Ordner werden veröffentlicht.
 const PUBLIC_PATHS = [
-  'index.html',
   'datenschutz.html',
   'impressum.html',
   '404.html',
@@ -24,6 +26,26 @@ const PUBLIC_PATHS = [
   'LICENSE',
   'SECURITY.md',
   'assets'
+];
+
+const INDEX_PARTS = 'src/pages/index';
+
+const IMAGES = [
+  {
+    out: 'assets/img/games/venus-sweepers.webp',
+    chunks: 'src/images/venus-sweepers.webp.b64',
+    sha256: 'ed332759ef6a320d96fbf565d9f6a75083889369336f9ebdba67457ae55bd16b'
+  },
+  {
+    out: 'assets/img/games/mine-the-asteroids.webp',
+    chunks: 'src/images/mine-the-asteroids.webp.b64',
+    sha256: '7d15d7997587ca458b63f0369fcb865ad8bf40d74948483e4e8b27fa1247b50f'
+  },
+  {
+    out: 'assets/img/og-image.jpg',
+    chunks: 'src/images/og-image.jpg.b64',
+    sha256: '2836d5e7ef70cf6fdf49571baf0ff63a210e09e0745dc238bd9e8cef6c7e3e42'
+  }
 ];
 
 const FIELDS = ['IMPRINT_NAME', 'IMPRINT_STREET', 'IMPRINT_CITY', 'IMPRINT_EMAIL'];
@@ -44,6 +66,44 @@ function readSecret(name) {
     fail(`Repository-Secret ${name} fehlt oder ist leer.`);
   }
   return raw.trim().replace(/\s+/g, ' ');
+}
+
+async function readTextParts(dir, suffix) {
+  let entries;
+  try {
+    entries = await readdir(path.join(ROOT, dir), { withFileTypes: true });
+  } catch {
+    fail(`Quellordner fehlt: ${dir}`);
+  }
+  const names = entries
+    .filter((entry) => entry.isFile() && entry.name.endsWith(suffix))
+    .map((entry) => entry.name)
+    .sort();
+  if (!names.length) fail(`Keine Quelldateien in ${dir}`);
+  return Promise.all(names.map((name) => readFile(path.join(ROOT, dir, name), 'utf8')));
+}
+
+async function assembleIndex() {
+  const parts = await readTextParts(INDEX_PARTS, '.html');
+  await writeFile(path.join(OUT, 'index.html'), parts.join(''), 'utf8');
+}
+
+async function assembleImages() {
+  for (const image of IMAGES) {
+    const parts = await readTextParts(image.chunks, '.txt');
+    const b64 = parts.join('').replace(/\s+/g, '');
+    if (!b64 || !/^[A-Za-z0-9+/]+={0,2}$/.test(b64)) {
+      fail(`Ungültige Bilddaten in ${image.chunks}`);
+    }
+    const data = Buffer.from(b64, 'base64');
+    const digest = createHash('sha256').update(data).digest('hex');
+    if (digest !== image.sha256) {
+      fail(`Prüfsumme stimmt nicht für ${image.out}`);
+    }
+    const target = path.join(OUT, image.out);
+    await mkdir(path.dirname(target), { recursive: true });
+    await writeFile(target, data);
+  }
 }
 
 const values = {};
@@ -79,6 +139,9 @@ for (const relative of PUBLIC_PATHS) {
     fail(`Öffentliche Datei oder Ordner fehlt: ${relative}`);
   }
 }
+
+await assembleIndex();
+await assembleImages();
 
 const tokens = Object.fromEntries(
   FIELDS.map((field) => [`{{${field}}}`, escapeHtml(values[field])])
