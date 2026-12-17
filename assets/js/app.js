@@ -14,11 +14,11 @@
     'antwars': {
       title: 'Ant Wars',
       kicker: 'Browsergame · Strategiespiel',
-      desc: 'Ameisenkolonie aufbauen, Territorium verteidigen und gegen andere Völker antreten – direkt im Browser.',
+      desc: 'Ameisenkolonie bauen und die Weltkarte erobern: Art wählen, Startgebiet sichern und Truppen gegen bis zu sieben Gegner in Marsch setzen.',
       image: 'assets/img/games/antwars.jpg',
       url: 'https://luistico12.github.io/antwars/',
       repo: 'https://github.com/luistico12/antwars',
-      tags: ['Strategie', 'Aufbau', 'Rundenbasiert'],
+      tags: ['Strategie', 'Aufbau', 'Eroberung'],
       playLabel: 'Ant Wars spielen',
       dot: '#ff2a55',
       preview: false,
@@ -27,27 +27,27 @@
     },
     'venus-sweepers': {
       title: 'Venus Sweepers',
-      kicker: 'Browsergame · Arcade',
-      desc: 'Schnelles Arcade-Action: Räume das Feld, weiche Gegnern aus und sammle Punkte in kurzen Runden.',
-      image: 'assets/img/games/venus-sweepers.jpg',
+      kicker: 'Browsergame · 3D-Aufbau',
+      desc: 'Dustronauts: Auf der Venus Staub saugen, in Kapseln packen und als Fracht verkaufen – Basis und Fahrzeuge ausbauen und fünf Regionen freischalten.',
+      image: 'assets/img/games/venus-sweepers.webp',
       url: 'https://luistico12.github.io/VSW/',
       repo: 'https://github.com/luistico12/VSW',
-      tags: ['Arcade', 'Action', 'Highscore'],
+      tags: ['3D', 'Aufbau', 'Saugen'],
       playLabel: 'Venus Sweepers spielen',
       embedUrl: 'https://luistico12.github.io/VSW/',
       dot: '#59e0ff',
       preview: true,
       blocked: false
     },
-    'letzter-brocken': {
-      title: 'Letzter Brocken',
-      kicker: 'Browsergame · Mining',
-      desc: 'Klassisches Mining-Spiel im Browser: Ressourcen abbauen, Upgrades kaufen und immer tiefer graben.',
-      image: 'assets/img/games/letzter-brocken.jpg',
+    'mine-the-asteroids': {
+      title: 'Mine the Asteroids',
+      kicker: 'Browsergame · 3D-Mining',
+      desc: 'Als Frachtpilot auf Station MTA-01 mit dem Rover ins Abbaufeld fahren, Erzadern abbauen, an die Handelsrakete verkaufen und die Ausrüstung aufrüsten.',
+      image: 'assets/img/games/mine-the-asteroids.webp',
       url: 'https://luistico12.github.io/mine-the-asteroids/',
       repo: 'https://github.com/luistico12/mine-the-asteroids',
-      tags: ['Mining', 'Idle', 'Browser'],
-      playLabel: 'Letzter Brocken spielen',
+      tags: ['3D', 'Mining', 'Weltraum'],
+      playLabel: 'Mine the Asteroids spielen',
       embedUrl: 'https://luistico12.github.io/mine-the-asteroids/',
       dot: '#ffb454',
       preview: true,
@@ -56,13 +56,15 @@
   };
 
   var PAGES = { index: 'index.html', datenschutz: 'datenschutz.html', impressum: 'impressum.html' };
+  var GAME_ALIASES = { 'letzter-brocken': 'mine-the-asteroids' };
+  var HASH_ALIASES = { 'projekt-letzter-brocken': 'projekt-mine-the-asteroids' };
 
   var SEARCH_INDEX = [
     { title: 'LMC Studio – Start', desc: 'Drei Freunde, kostenlose Browsergames, Minecraft-Plugins und Mods.', cat: 'Bereich', catLabel: 'Start', icon: 'i-sparkles', href: '#start', page: 'index' },
     { title: 'Projekte', desc: 'Alle Browsergames, Paper-Plugins und NeoForge-Mods im Überblick.', cat: 'Bereich', catLabel: 'Übersicht', icon: 'i-folder', href: '#projekte', page: 'index' },
-    { title: 'Ant Wars', desc: 'Browsergame: Ameisenkolonie aufbauen und Territorium verteidigen.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-antwars', page: 'index', quick: true },
-    { title: 'Venus Sweepers', desc: 'Browsergame: schnelle Arcade-Action mit Highscores.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-venus-sweepers', page: 'index', quick: true },
-    { title: 'Letzter Brocken', desc: 'Browsergame: Ressourcen abbauen, Upgrades kaufen, tiefer graben.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-letzter-brocken', page: 'index', quick: true },
+    { title: 'Ant Wars', desc: 'Browsergame: Ameisenkolonie bauen und die Weltkarte erobern.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-antwars', page: 'index', quick: true },
+    { title: 'Venus Sweepers', desc: 'Browsergame: Dustronauts – Venus Sweepers. 3D-Saug- und Aufbauspiel auf der Venus: Staub saugen, Kapseln packen, Basis ausbauen.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-venus-sweepers', page: 'index', quick: true },
+    { title: 'Mine the Asteroids', desc: 'Browsergame: 3D-Mining im All – Erzadern abbauen, Fracht verkaufen, Ausrüstung aufrüsten.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-mine-the-asteroids', page: 'index', quick: true },
     { title: 'FancyEggs', desc: 'Paper-Plugin: Eier mit individuellen Fähigkeiten und Effekten.', cat: 'Plugin', catLabel: 'Plugin', icon: 'i-plug', href: '#projekt-fancyeggs', page: 'index' },
     { title: 'FancyCrystal', desc: 'Paper-Plugin: Kristalle mit besonderen Kräften für deinen Server.', cat: 'Plugin', catLabel: 'Plugin', icon: 'i-plug', href: '#projekt-fancycrystal', page: 'index' },
     { title: 'FancyClicker', desc: 'Paper-Plugin: Klick-Mechaniken und Belohnungen für Spieler.', cat: 'Plugin', catLabel: 'Plugin', icon: 'i-plug', href: '#projekt-fancyclicker', page: 'index' },
@@ -565,9 +567,18 @@
 
     var render = function (query) {
       var q = (query || '').trim().toLowerCase();
-      current = !q ? SEARCH_INDEX.slice(0, 8) : SEARCH_INDEX.filter(function (item) {
-        return (item.title + ' ' + item.desc + ' ' + item.cat + ' ' + item.catLabel).toLowerCase().indexOf(q) !== -1;
-      });
+      if (!q) {
+        current = SEARCH_INDEX.slice(0, 8);
+      } else {
+        var titleHits = [];
+        var otherHits = [];
+        SEARCH_INDEX.forEach(function (item) {
+          var hay = (item.title + ' ' + item.desc + ' ' + item.cat + ' ' + item.catLabel).toLowerCase();
+          if (hay.indexOf(q) === -1) return;
+          if (item.title.toLowerCase().indexOf(q) !== -1) titleHits.push(item); else otherHits.push(item);
+        });
+        current = titleHits.concat(otherHits);
+      }
       resultsEl.textContent = '';
       activeIndex = -1;
       input.removeAttribute('aria-activedescendant');
@@ -752,7 +763,7 @@
       frame.setAttribute('title', g.title + ' – spielbares Browsergame');
       frame.setAttribute('allow', 'fullscreen; autoplay; gamepad');
       frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-      frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups');
+      frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-pointer-lock');
       frame.setAttribute('src', g.url);
       window.clearTimeout(loadTimer);
       loadTimer = window.setTimeout(function () { if (loading) loading.hidden = true; }, 6000);
@@ -827,8 +838,12 @@
     var syncFromHash = function () {
       var h = window.location.hash || '';
       var m = h.match(/^#game\/([a-z0-9-]+)$/);
-      if (m && GAMES[m[1]]) {
-        show(m[1], true);
+      var slug = m ? (GAME_ALIASES[m[1]] || m[1]) : null;
+      if (slug && GAMES[slug]) {
+        if (m[1] !== slug) {
+          try { history.replaceState({ game: slug }, '', '#game/' + slug); } catch (e) {}
+        }
+        show(slug, true);
       } else if (dialog.open && !closedByUs) {
         hide(false);
       }
@@ -869,17 +884,19 @@
       var href = link.getAttribute('href');
       if (!href || href === '#' || href.indexOf('#game/') === 0) return;
       if (link.hasAttribute('data-game') || link.hasAttribute('data-search-open') || link.getAttribute('data-cookie-settings') !== null) return;
-      var id = href.slice(1);
+      var id = HASH_ALIASES[href.slice(1)] || href.slice(1);
       if (!document.getElementById(id)) return;
       e.preventDefault();
       var isSkip = link.classList.contains('skip-link');
       goToHash(id, { skip: isSkip, noHistory: isSkip, focus: isSkip });
     });
     if (window.location.hash && window.location.hash.indexOf('#game/') !== 0) {
-      var id = window.location.hash.slice(1);
+      var rawId = window.location.hash.slice(1);
+      var id = HASH_ALIASES[rawId] || rawId;
       window.setTimeout(function () {
         var el = document.getElementById(id);
         if (el) {
+          if (rawId !== id) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
           el.scrollIntoView({ behavior: 'auto', block: 'start' });
           el.classList.add('is-flash');
           window.setTimeout(function () { el.classList.remove('is-flash'); }, 1900);
