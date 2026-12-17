@@ -15,7 +15,7 @@
       title: 'Ant Wars',
       kicker: 'Browsergame · Strategiespiel',
       desc: 'Ameisenkolonie bauen und die Weltkarte erobern: Art wählen, Startgebiet sichern und Truppen gegen bis zu sieben Gegner in Marsch setzen.',
-      image: 'assets/img/games/antwars.jpg',
+      image: 'assets/img/games/antwars.webp',
       url: 'https://luistico12.github.io/antwars/',
       repo: 'https://github.com/luistico12/antwars',
       tags: ['Strategie', 'Aufbau', 'Eroberung'],
