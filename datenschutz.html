@@ -125,8 +125,8 @@
         <h1>Datenschutzerklärung</h1>
         <p class="legal-hero__lead">Wir sammeln so wenig Daten wie möglich. Diese Erklärung sagt dir klar, welche Daten beim Besuch dieser Website und beim Spielen anfallen – und welche Rechte du hast.</p>
         <div class="legal-meta">
-          <span class="chip chip--soft">Stand: 16. Dezember 2026</span>
-          <span class="chip">Version 1.1.0</span>
+          <span class="chip chip--soft">Stand: 17. Dezember 2026</span>
+          <span class="chip">Version 1.2.0</span>
           <span class="chip">Deutsch</span>
         </div>
       </div>
@@ -187,15 +187,15 @@
         <article class="legal-card" id="spiele">
           <h2><span class="num">04</span>Eingebettete Spiele &amp; Drittanbieter</h2>
           <p>Unsere Browsergames öffnen sich entweder in einem neuen Tab oder direkt auf dieser Seite in einem Spiel-Fenster. Die Spiele werden ebenfalls über <strong>GitHub Pages</strong> unter <code>luistico12.github.io</code> ausgeliefert. Beim Laden eines Spiels gelten daher die unter „Hosting“ beschriebenen technischen Verbindungsdaten von GitHub.</p>
-          <p>Die Spiele sind eigenständige Anwendungen. Sie laufen in einem <strong>iframe mit eingeschränkten Rechten</strong> (unter anderem ohne Navigation des übergeordneten Fensters). Weil sie auf demselben Host wie diese Website liegen, können sie technisch auf gleichursprüngliche Speicher zugreifen; auf Eingaben auf dieser Website (es gibt keine Formulare oder Konten) haben sie keinen Zugriff.</p>
-          <p>Einzelne Spiele binden eigene Ressourcen von Drittanbietern ein. Nach unserem aktuellen Kenntnisstand sind das:</p>
+          <p>Die Spiele sind eigenständige Anwendungen. Sie laufen in einem <strong>iframe mit eingeschränkten Rechten</strong> (unter anderem ohne Navigation des übergeordneten Fensters). Für lokale Spielstände sind unsere Spiele gleichursprünglich eingebunden und teilen daher technisch den Ursprung mit dieser Website; sie könnten deshalb auch auf gleichursprüngliche Daten dieser Seite zugreifen. Wir betten dort nur unsere eigenen Spiele ein. Formulare, Konten oder sensible Eingaben gibt es auf dieser Website nicht.</p>
+          <p>Nach unserem aktuellen Kenntnisstand bindet nur <strong>Ant Wars</strong> Ressourcen von Drittanbietern ein:</p>
           <ul>
-            <li><strong>Ant Wars</strong> (öffnet in einem neuen Tab): lädt unter anderem Ressourcen von jsDelivr und nutzt einen Backend-Dienst von Supabase (Supabase Inc., USA); das Spiel zeigt ein eigenes Cookie-/Datenschutzfenster und gegebenenfalls Werbeplätze.</li>
-            <li><strong>Venus Sweepers</strong> (im Spiel-Fenster): lädt Schriftarten von Google Fonts (Google Ireland Limited, Irland / Google LLC, USA).</li>
-            <li><strong>Letzter Brocken</strong> (im Spiel-Fenster): lädt Ressourcen von jsDelivr (cdn.jsdelivr.net).</li>
+            <li><strong>Ant Wars</strong> (öffnet in einem neuen Tab): lädt unter anderem Ressourcen von jsDelivr (cdn.jsdelivr.net) und nutzt einen Backend-Dienst von Supabase (Supabase Inc., USA); das Spiel zeigt ein eigenes Cookie-/Datenschutzfenster und gegebenenfalls Werbeplätze.</li>
+            <li><strong>Venus Sweepers</strong> (im Spiel-Fenster): lädt keine Drittanbieter-Ressourcen; Schriften und 3D-Bibliothek sind lokal im Spiel eingebunden. Spielstände und Einstellungen bleiben in deinem Browser.</li>
+            <li><strong>Mine the Asteroids</strong> (im Spiel-Fenster): lädt keine Drittanbieter-Ressourcen; Schriften und 3D-Bibliothek sind lokal im Spiel eingebunden. Der Spielstand bleibt in deinem Browser.</li>
           </ul>
           <p>Beim Laden solcher Ressourcen werden technische Verbindungsdaten wie deine IP-Adresse, Browserangaben und Zeitpunkt an den jeweiligen Anbieter übertragen. Die Anbieter können dabei auch Cookies oder ähnliche Technologien einsetzen. Wir haben auf diese Verarbeitung keinen Einfluss; es gelten die Datenschutzhinweise des jeweiligen Anbieters. Wenn du das vermeiden möchtest, öffne die Spiele nicht oder nutze eine entsprechende Browsereinstellung.</p>
-          <p>Eine zentrale Anmeldung oder ein Konto auf unserer Website gibt es nicht. Spielstände und Einstellungen werden vom jeweiligen Spiel verwaltet – bei Ant Wars können sie in dessen Backend gespeichert werden, bei den anderen Spielen in der Regel nur lokal in deinem Browser.</p>
+          <p>Eine zentrale Anmeldung oder ein Konto auf unserer Website gibt es nicht. Spielstände und Einstellungen werden vom jeweiligen Spiel verwaltet – bei Ant Wars können sie in dessen Backend gespeichert werden, bei Venus Sweepers und Mine the Asteroids bleiben sie lokal in deinem Browser.</p>
         </article>
 
         <article class="legal-card" id="links">
@@ -230,7 +230,7 @@
             <li><strong>HTTPS</strong> – die gesamte Seite wird verschlüsselt über GitHub Pages ausgeliefert.</li>
             <li><strong>Strenge Content-Security-Policy</strong> – es dürfen nur eigene Skripte, Stile und Schriften geladen werden; Inline-Skripte und fremde Skripte sind blockiert.</li>
             <li><strong>Keine Drittanbieter-Ressourcen auf dieser Website</strong> – Schriften, Symbole und Bilder liegen lokal auf dem Server; es gibt hier keine externen Analyse- oder Werbedienste. Einzelne Spiele laden eigene Drittanbieter-Ressourcen (siehe Abschnitt 04).</li>
-            <li><strong>Sandbox für Spiele</strong> – eingebettete Spiele laufen in einem iframe mit eingeschränkten Rechten und können das übergeordnete Fenster nicht navigieren.</li>
+            <li><strong>Sandbox für Spiele</strong> – eingebettete Spiele laufen in einem iframe mit eingeschränkten Rechten und können das übergeordnete Fenster nicht navigieren. Für lokale Spielstände sind unsere eigenen Spiele gleichursprünglich eingebunden; fremde Spiele werden nicht eingebettet.</li>
             <li><strong>Schutz vor Einbettung</strong> – diese Website kann nicht in fremde Seiten eingebettet werden (Frameguard und CSP).</li>
             <li><strong>Datensparsamkeit</strong> – es gibt keine Formulare, keine Benutzerkonten und keine Datenbank.</li>
           </ul>
@@ -239,7 +239,7 @@
 
         <article class="legal-card" id="aktualitaet">
           <h2><span class="num">08</span>Aktualität dieser Erklärung</h2>
-          <p>Diese Datenschutzerklärung hat den Stand <strong>16. Dezember 2026</strong> (Version 1.1.0). Wir passen sie an, wenn sich die Website, die eingesetzte Technik oder die Rechtslage ändern.</p>
+          <p>Diese Datenschutzerklärung hat den Stand <strong>17. Dezember 2026</strong> (Version 1.2.0). Wir passen sie an, wenn sich die Website, die eingesetzte Technik oder die Rechtslage ändern.</p>
           <p>Es gilt die jeweils auf dieser Seite veröffentlichte Fassung. Frühere Fassungen werden nicht archiviert, weil sich die Website noch im Aufbau befindet.</p>
           <div class="terminal__foot">
             <button class="copy-btn icon-btn icon-btn--sm" type="button" data-copy="https://luistico12.github.io/lmc-studio/datenschutz.html" data-copy-label="Datenschutz-Link" aria-label="Link zur Datenschutzerklärung kopieren">
@@ -249,7 +249,7 @@
         </article>
 
         <div class="legal-foot">
-          <span>LMC Studio · Datenschutz · Version 1.1.0</span>
+          <span>LMC Studio · Datenschutz · Version 1.2.0</span>
           <a href="impressum.html">Zum Impressum <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-right"></use></svg></a>
         </div>
       </div>
@@ -260,7 +260,7 @@
     <div class="container">
       <div class="site-footer__bottom">
         <p>© <span data-year>2026</span> LMC Studio · Luis D., Eliah Z. &amp; Leander H.</p>
-        <p>Version 1.1.0 · Stand: 16. Dezember 2026</p>
+        <p>Version 1.2.0 · Stand: 17. Dezember 2026</p>
         <p><a href="index.html">Startseite</a> · <a href="impressum.html">Impressum</a> · <button class="footer-link-btn" type="button" data-cookie-settings>Cookie-Einstellungen</button></p>
       </div>
     </div>
