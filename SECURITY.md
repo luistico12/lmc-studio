@@ -30,7 +30,7 @@ Wir bemühen uns um eine schnelle Rückmeldung. Bitte gib uns angemessene Zeit z
 
 ## Unterstützte Versionen
 
-Aktuell wird nur der Stand auf dem Branch `main` unterstützt (Version 1.2.0, Stand 17. Dezember 2026).
+Aktuell wird nur der Stand auf dem Branch `main` unterstützt (Version 1.3.0, Stand 20. Dezember 2026).
 
 ## Hinweis zu eingebetteten Spielen
 
