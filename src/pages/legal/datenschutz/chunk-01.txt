@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; frame-src https://luistico12.github.io; child-src https://luistico12.github.io; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Datenschutzerklärung – LMC Studio</title>
+  <meta name="description" content="Datenschutzerklärung von LMC Studio: Hosting über GitHub Pages, keine Tracking-Cookies, eingebettete Spiele, externe Links und deine Rechte.">
+  <meta name="theme-color" content="#070709">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://luistico12.github.io/lmc-studio/datenschutz.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="LMC Studio">
+  <meta property="og:title" content="Datenschutzerklärung – LMC Studio">
+  <meta property="og:description" content="Wie LMC Studio mit Daten umgeht: GitHub Pages, nur ein lokaler Cookie-Hinweis, keine Tracker.">
+  <meta property="og:url" content="https://luistico12.github.io/lmc-studio/datenschutz.html">
+  <meta property="og:image" content="https://luistico12.github.io/lmc-studio/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+  <script src="assets/js/boot.js"></script>
+  <script src="assets/js/frame-guard.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="datenschutz">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__stars"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__glow bg__glow--red"></div>
+    <div class="bg__glow bg__glow--violet"></div>
+    <div class="bg__scan"></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html#start" aria-label="LMC Studio – zur Startseite">
+        <span class="brand__pixel" aria-hidden="true">LMC</span>
+        <span class="brand__suffix">.STUDIO</span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html#start">Start</a>
+        <a class="nav-link" href="index.html#projekte">Projekte</a>
+        <a class="nav-link" href="index.html#team">Team</a>
+        <a class="nav-link" href="index.html#opensource">Open Source</a>
+        <a class="nav-link" href="index.html#faq">FAQ</a>
+        <a class="nav-link" href="index.html#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-search-open aria-label="Website durchsuchen (Strg + K)">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-search"></use></svg>
+          <span class="search-trigger__label">Suchen</span>
+          <kbd>Strg K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/luistico12" target="_blank" rel="noopener noreferrer" aria-label="LMC Studio auf GitHub (öffnet in neuem Tab)">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-github"></use></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu__backdrop"></div>
+    <div class="mobile-menu__sheet" role="dialog" aria-modal="true" aria-label="Mobiles Menü">
+      <p class="mobile-menu__label">Navigation</p>
+      <nav class="mobile-nav" aria-label="Mobile Hauptnavigation">
+        <a href="index.html#start"><span>01</span>Start</a>
+        <a href="index.html#projekte"><span>02</span>Projekte</a>
+        <a href="index.html#team"><span>03</span>Team</a>
+        <a href="index.html#opensource"><span>04</span>Open Source</a>
+        <a href="index.html#faq"><span>05</span>FAQ</a>
+        <a href="index.html#kontakt"><span>06</span>Kontakt</a>
+      </nav>
+      <div class="mobile-menu__extra">
+        <button class="btn btn-ghost btn-sm btn-block" type="button" data-search-open>
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-search"></use></svg>
+          Website durchsuchen
+        </button>
+        <a class="btn btn-primary btn-sm btn-block" href="https://whatsapp.com/channel/0029Vb9rYgGBlHpbD9Fo1N1a" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-whatsapp"></use></svg>
+          WhatsApp-Kanal folgen
+        </a>
+        <a class="btn btn-ghost btn-sm btn-block" href="https://discord.gg/vdSknNvm3A" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-discord"></use></svg>
+          Discord beitreten
+        </a>
+      </div>
+      <div class="mobile-menu__foot">
+        <p>Kostenlos. Offen. Open Source.</p>
+        <div class="mobile-socials">
+          <a class="icon-btn icon-btn--sm" href="https://whatsapp.com/channel/0029Vb9rYgGBlHpbD9Fo1N1a" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp-Kanal">
+            <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-whatsapp"></use></svg>
+          </a>
+          <a class="icon-btn icon-btn--sm" href="https://github.com/luistico12" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-github"></use></svg>
+          </a>
+          <a class="icon-btn icon-btn--sm" href="https://discord.gg/vdSknNvm3A" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+            <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-discord"></use></svg>
+          </a>
+        </div>
+        <div class="mobile-legal">
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="impressum.html">Impressum</a>
+          <button class="footer-link-btn" type="button" data-cookie-settings>Cookies</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <section class="legal-hero">
+      <div class="container">
+        <a class="back-link" href="index.html">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-left"></use></svg>
+          Zurück zur Startseite
+        </a>
+        <p class="eyebrow"><span class="eyebrow__num">Rechtliches</span>Transparenz</p>
+        <h1>Datenschutzerklärung</h1>
+        <p class="legal-hero__lead">Wir sammeln so wenig Daten wie möglich. Diese Erklärung sagt dir klar, welche Daten beim Besuch dieser Website und beim Spielen anfallen – und welche Rechte du hast.</p>
+        <div class="legal-meta">
+          <span class="chip chip--soft">Stand: 20. Dezember 2026</span>
+          <span class="chip">Version 1.3.0</span>
+          <span class="chip">Deutsch</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="legal-toc" aria-label="Inhaltsverzeichnis">
+        <p class="legal-toc__title">Inhalt</p>
+        <ol>
+          <li><a href="#verantwortlich">Verantwortlicher</a></li>
+          <li><a href="#hosting">Hosting</a></li>
+          <li><a href="#cookies">Cookies &amp; Speicher</a></li>
+          <li><a href="#spiele">Spiele</a></li>
+          <li><a href="#links">Externe Links</a></li>
