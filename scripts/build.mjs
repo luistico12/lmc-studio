@@ -43,8 +43,13 @@ const IMAGES = [
   },
   {
     out: 'assets/img/games/mine-the-asteroids.webp',
-    chunks: 'src/images/mine-the-asteroids.webp.b64',
-    sha256: '7d15d7997587ca458b63f0369fcb865ad8bf40d74948483e4e8b27fa1247b50f'
+    chunks: 'src/images/mine-the-asteroids-poster.webp.b64',
+    sha256: '32ca6abfe69b5d6e3261a129fe48169e5042e281f472389dc654aba83b425436'
+  },
+  {
+    out: 'assets/img/games/steal-a-guy.webp',
+    chunks: 'src/images/steal-a-guy.webp.b64',
+    sha256: 'af6dcf82119ce8ac3f2752e5d41b1e090b959175ab0d4efe5a97294870c2c944'
   },
   {
     out: 'assets/img/og-image.jpg',
