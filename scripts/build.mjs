@@ -41,7 +41,7 @@ const IMAGES = [
   {
     out: 'assets/img/games/venus-sweepers.webp',
     chunks: 'src/images/venus-sweepers.webp.b64',
-    sha256: 'ed332759ef6a320d96fbf565d9f6a75083889369336f9ebdba67457ae55bd16b'
+    sha256: '59d3de6efdb93be2e6ade702371d7659c05d79cb6c12d974019dfe4d140856db'
   },
   {
     out: 'assets/img/games/mine-the-asteroids.webp',
