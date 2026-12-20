@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Baut die öffentliche Website nach _site/ und setzt die Impressum-Daten
 // aus den Repository-Secrets ein. Secret-Werte werden nie ausgegeben.
-// Große Quellen (Startseite, Bilder) liegen zerlegt unter src/ und werden hier
+// Große Quellen (Startseite, Datenschutz, Bilder) liegen zerlegt unter src/ und werden hier
 // zusammengesetzt; src/ selbst wird nicht veröffentlicht.
 
 import { createHash } from 'node:crypto';
@@ -14,7 +14,6 @@ const OUT = path.join(ROOT, '_site');
 
 // Nur diese Dateien und Ordner werden veröffentlicht.
 const PUBLIC_PATHS = [
-  'datenschutz.html',
   'impressum.html',
   '404.html',
   'robots.txt',
@@ -28,7 +27,10 @@ const PUBLIC_PATHS = [
   'assets'
 ];
 
-const INDEX_PARTS = 'src/pages/index';
+const ASSEMBLED_PAGES = [
+  { out: 'index.html', parts: 'src/pages/index', suffix: '.html' },
+  { out: 'datenschutz.html', parts: 'src/pages/legal/datenschutz', suffix: '.txt' }
+];
 
 const IMAGES = [
   {
@@ -93,9 +95,11 @@ async function readTextParts(dir, suffix) {
   return Promise.all(names.map((name) => readFile(path.join(ROOT, dir, name), 'utf8')));
 }
 
-async function assembleIndex() {
-  const parts = await readTextParts(INDEX_PARTS, '.html');
-  await writeFile(path.join(OUT, 'index.html'), parts.join(''), 'utf8');
+async function assemblePages() {
+  for (const page of ASSEMBLED_PAGES) {
+    const parts = await readTextParts(page.parts, page.suffix);
+    await writeFile(path.join(OUT, page.out), parts.join(''), 'utf8');
+  }
 }
 
 async function assembleImages() {
@@ -150,7 +154,7 @@ for (const relative of PUBLIC_PATHS) {
   }
 }
 
-await assembleIndex();
+await assemblePages();
 await assembleImages();
 
 const tokens = Object.fromEntries(
