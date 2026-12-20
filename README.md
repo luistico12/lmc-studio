@@ -1,6 +1,6 @@
 # LMC Studio – Website
 
-Offizielle Website von **LMC Studio** (Luis D., Eliah Z., Leander H.): kostenlose Browsergames, Paper-Plugins und NeoForge-Mods. Alles für immer kostenlos und Open Source.
+Offizielle Website von **LMC Studio** (Luis D., Eliah Z., Leander H.): kostenlose Browsergames, Paper-Plugins und NeoForge-Mods. Alles für immer kostenlos; die LMC-Projekte sind Open Source.
 
 - Live: https://luistico12.github.io/lmc-studio/
 - Datenschutz: https://luistico12.github.io/lmc-studio/datenschutz.html
@@ -56,6 +56,6 @@ Auf der veröffentlichten Website sind die Impressum-Angaben öffentlich sichtba
 
 - Website-Code: MIT-Lizenz (siehe [LICENSE](LICENSE))
 - Schriften: SIL Open Font License 1.1 (siehe `assets/fonts/OFL-*.txt`)
-- Spielinhalte, Screenshots und Namen der einzelnen Projekte: siehe jeweiliges Repository auf GitHub
+- Spielinhalte, Screenshots und Namen der einzelnen Projekte: siehe jeweiliges Repository auf GitHub; „Steal a Guy“ (von Eliah) läuft auf Freebuff Sites und ist nicht Open Source
 
 „Minecraft“ ist ein Markenzeichen von Mojang Studios/Microsoft. Keine Verbindung zu Mojang oder Microsoft.
