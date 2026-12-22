@@ -28,7 +28,7 @@
     'venus-sweepers': {
       title: 'Venus Sweepers',
       kicker: 'Browsergame · 3D-Aufbau',
-      desc: 'Dustronauts: Auf der Venus Staub saugen, in Kapseln packen und als Fracht verkaufen – Basis und Fahrzeuge ausbauen und fünf Regionen freischalten.',
+      desc: 'Auf der Venus Staub saugen, in Kapseln packen und als Fracht verkaufen – Basis und Fahrzeuge ausbauen und fünf Regionen freischalten.',
       image: 'assets/img/games/venus-sweepers.webp',
       url: 'https://luistico12.github.io/VSW/',
       repo: 'https://github.com/luistico12/VSW',
@@ -63,7 +63,7 @@
     { title: 'LMC Studio – Start', desc: 'Drei Freunde, kostenlose Browsergames, Minecraft-Plugins und Mods.', cat: 'Bereich', catLabel: 'Start', icon: 'i-sparkles', href: '#start', page: 'index' },
     { title: 'Projekte', desc: 'Alle Browsergames, Paper-Plugins und NeoForge-Mods im Überblick.', cat: 'Bereich', catLabel: 'Übersicht', icon: 'i-folder', href: '#projekte', page: 'index' },
     { title: 'Ant Wars', desc: 'Browsergame: Ameisenkolonie bauen und die Weltkarte erobern.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-antwars', page: 'index', quick: true },
-    { title: 'Venus Sweepers', desc: 'Browsergame: Dustronauts – Venus Sweepers. 3D-Saug- und Aufbauspiel auf der Venus: Staub saugen, Kapseln packen, Basis ausbauen.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-venus-sweepers', page: 'index', quick: true },
+    { title: 'Venus Sweepers', desc: 'Browsergame: 3D-Saug- und Aufbauspiel auf der Venus: Staub saugen, Kapseln packen, Basis ausbauen.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-venus-sweepers', page: 'index', quick: true },
     { title: 'Mine the Asteroids', desc: 'Browsergame: 3D-Mining im All – Erzadern abbauen, Fracht verkaufen, Ausrüstung aufrüsten.', cat: 'Browsergame', catLabel: 'Spiel', icon: 'i-gamepad', href: '#projekt-mine-the-asteroids', page: 'index', quick: true },
     { title: 'FancyEggs', desc: 'Paper-Plugin: Eier mit individuellen Fähigkeiten und Effekten.', cat: 'Plugin', catLabel: 'Plugin', icon: 'i-plug', href: '#projekt-fancyeggs', page: 'index' },
     { title: 'FancyCrystal', desc: 'Paper-Plugin: Kristalle mit besonderen Kräften für deinen Server.', cat: 'Plugin', catLabel: 'Plugin', icon: 'i-plug', href: '#projekt-fancycrystal', page: 'index' },
